@@ -1,0 +1,6 @@
+ID,DonorName,FoodName,Quantity,ExpirationDate,Location
+40,ABC Firini,Ekmek,40,2026-12-20,Kadikoy
+20,Market A,Sut,15,2026-12-21,Besiktas
+60,Market B,Sebze,30,2026-12-22,Uskudar
+10,ABC Firini,Meyve,20,2026-12-23,Kadikoy
+30,Market C,Peynir,10,2026-12-24,Sisli

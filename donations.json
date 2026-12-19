@@ -1,0 +1,42 @@
+[
+  {
+    "id": 40,
+    "donorName": "ABC Firini",
+    "foodName": "Ekmek",
+    "quantity": 40,
+    "expirationDate": "2026-12-20",
+    "location": "Kadikoy"
+  },
+  {
+    "id": 20,
+    "donorName": "Market A",
+    "foodName": "Sut",
+    "quantity": 15,
+    "expirationDate": "2026-12-21",
+    "location": "Besiktas"
+  },
+  {
+    "id": 60,
+    "donorName": "Market B",
+    "foodName": "Sebze",
+    "quantity": 30,
+    "expirationDate": "2026-12-22",
+    "location": "Uskudar"
+  },
+  {
+    "id": 10,
+    "donorName": "ABC Firini",
+    "foodName": "Meyve",
+    "quantity": 20,
+    "expirationDate": "2026-12-23",
+    "location": "Kadikoy"
+  },
+  {
+    "id": 30,
+    "donorName": "Market C",
+    "foodName": "Peynir",
+    "quantity": 10,
+    "expirationDate": "2026-12-24",
+    "location": "Sisli"
+  }
+]
