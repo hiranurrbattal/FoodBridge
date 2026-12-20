@@ -6,6 +6,7 @@
 #include "Search.h"
 #include "Stack.h"
 #include "FileManager.h"
+#include "Graph.h"
 
 int main()
 {
@@ -32,10 +33,10 @@ int main()
     {30, "Market C", "Peynir", 10, "2026-12-24", "Sisli"}
     };
 
-    // CSV KAYDETME TESTI
+    
     saveDonations(donations, 5);
 
-    // CSV OKUMA TESTI
+    
     Donation loadedDonations[10];
 
     int loadedCount = loadDonations(loadedDonations, 10);
@@ -50,10 +51,9 @@ int main()
             << std::endl;
     }
 
-    // JSON KAYDETME
+    
     saveDonationsJSON(donations, 5);
 
-    // JSON OKUMA
     Donation jsonDonations[10];
 
     int jsonCount = loadDonationsJSON(jsonDonations, 10);
@@ -167,6 +167,23 @@ int main()
 
     std::cout << "\nUNDO SONRASI AVL AGACI:\n";
     tree.display();
+
+    Graph graph;
+
+    int firin = graph.addCenter("Firin");
+    int depo = graph.addCenter("Depo");
+    int yardimMerkezi = graph.addCenter("Yardim Merkezi");
+
+    graph.addRoad(firin, depo, 5);
+    graph.addRoad(depo, yardimMerkezi, 3);
+    graph.addRoad(firin, yardimMerkezi, 10);
+
+    std::cout << "\nMERKEZLER VE YOLLAR:\n";
+    graph.display();
+    std::cout << "\nFIRINDAN ULASILABILEN MERKEZLER:\n";
+    graph.bfs(firin);
+    std::cout << "\nFIRINDAN YARDIM MERKEZINE ROTA:\n";
+    graph.dijkstra(firin, yardimMerkezi);
 
     std::cout << "\nProgrami kapatmak icin Enter'a basin.";
     std::cin.get();
