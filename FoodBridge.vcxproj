@@ -128,6 +128,8 @@
     <ClCompile Include="Donation.h" />
     <ClCompile Include="FileManager.cpp" />
     <ClCompile Include="FoodBridge.cpp" />
+    <ClCompile Include="Graph.cpp" />
+    <ClCompile Include="Queue.cpp" />
     <ClCompile Include="Search.cpp" />
     <ClCompile Include="Sorting.cpp" />
     <ClCompile Include="Stack.cpp" />
@@ -135,6 +137,8 @@
   <ItemGroup>
     <ClInclude Include="AVLTree.h" />
     <ClInclude Include="FileManager.h" />
+    <ClInclude Include="Graph.h" />
+    <ClInclude Include="Queue.h" />
     <ClInclude Include="Search.h" />
     <ClInclude Include="Sorting.h" />
     <ClInclude Include="Stack.h" />
