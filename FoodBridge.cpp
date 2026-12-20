@@ -9,6 +9,7 @@
 #include "Stack.h"
 #include "FileManager.h"
 #include "Graph.h"
+#include "Queue.h"
 
 void showMenu()
 {
@@ -155,6 +156,14 @@ int main()
 
             std::cout << "Son kullanma tarihi (YYYY-MM-DD): ";
             std::getline(std::cin, date);
+
+            for (char& ch : date)
+            {
+                if (ch == ' ')
+                {
+                    ch = '-';
+                }
+            }
 
             std::cout << "Konum: ";
             std::getline(std::cin, location);
